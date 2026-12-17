@@ -7,7 +7,10 @@ reason, within 140 characters, to entry.txt in the output directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "Cache Ate Prod (it was hungry, and nobody fed it a TTL)"
+ALERT = "Cache Ate Prod "
+REASON = "(it was hungry, and nobody fed it a TTL)"
+
+ENTRY_TEXT = ALERT + REASON
 
 
 def main() -> None:
